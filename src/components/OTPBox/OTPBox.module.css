@@ -1,0 +1,31 @@
+.otp-wrapper {
+    display: flex;
+    gap: 15px;
+    overflow: hidden;
+}
+
+.digit-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    border: solid 2px rgba(255,255,255,0.5);
+    overflow: hidden;
+}
+
+.digit-box:focus-within {
+    border: solid 2px var(--green);
+    box-shadow: rgba(41, 171, 135, 0.35) 0px 10px 15px;
+    color: var(--green);
+}
+
+.digit {
+    height: 50px;
+    width: 50px;
+    outline: none;
+    border: none;
+    background-color: transparent;
+    padding-left: 17px;
+    font-size: 25px;
+    font-weight: 600;
+}
+
